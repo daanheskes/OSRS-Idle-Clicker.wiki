@@ -1,0 +1,2 @@
+Weapons
+All the scimitars!
